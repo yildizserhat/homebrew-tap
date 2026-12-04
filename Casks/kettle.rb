@@ -7,7 +7,7 @@ cask "kettle" do
   desc "Menu bar app that runs scheduled AI CLI prompts and keeps the Mac awake"
   homepage "https://github.com/yildizserhat/kettle-macos"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
   depends_on arch: :arm64
 
   app "Kettle.app"
